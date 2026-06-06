@@ -1,574 +1,56 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    
 }
+
 <!-- banner one start -->
 
 <div class="xc-banner-one pt-20 pb-40">
     <div class="container">
         <div class="row">
-            <div class="col-xl-3 col-xxl-2 d-none d-xl-block">
-                <div class="xc-banner-one__cat">
-                    <ul>
-                        <li><a href="#">Fashion & Accessories</a></li>
-                        <li><a href="#">Sports & Entertainment</a></li>
-                        <li><a href="#">Health & Beauty</a></li>
-                        <li><a href="#">Digital & Electronics</a></li>
-                        <li><a href="#">Tools, Equipment</a></li>
-                        <li><a href="#">Sports and Outdoor</a></li>
-                        <li><a href="#">Travel & Accessories</a></li>
-                        <li><a href="#">Machinery tools</a></li>
-                        <li><a href="#">More category</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-12 col-xl-9 col-xxl-10">
-                <div class="xc-main-slider">
-                    <div class="xc-main-slider__carousel swiftcart-owl__carousel owl-carousel" data-owl-options='{
-                        "loop" : true,
-                        "animateOut" : "fadeOut" ,
-                        "animateIn" : "fadeIn" ,
-                        "items" : 1,
-                        "autoplay" : true,
-                        "autoplayTimeout" : 7000,
-                        "smartSpeed" : 1000,
-                        "nav" : false,
-                        "navText" : ["<span class=\"fa-solid fa-chevron-left\"></span>","<span class=\"fa-solid fa-chevron-right\"></span>"],
-                        "dots": false,
-                        "margin": 0
-                        }'>
-
-                        <div class="xc-main-slider__item item">
-                            <div class="xc-main-slider__left">
-                                <div class="xc-main-slider__content">
-                                    <span class="xc-main-slider__subtitle">INTRODUCING NEW</span>
-                                    <h3 class="xc-main-slider__title">Xiaomi Mi 11 Ultra <br> 12GB+256GB</h3>
-                                    <p class="xc-main-slider__info">*Data provided by internal laboratories. Industry
-                                        <br> measurement.
-                                    </p>
-                                    <div class="xc-main-slider__btn">
-                                        <a class="swiftcart-btn" href="shop.html">Shop now <i class="icon-next"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="xc-main-slider__right">
-                                <div class="xc-main-slider__img">
-                                    <img src="~/img/slider/slider-1-1.png" alt="mobile">
-                                    <span class="xc-main-slider__price">$590</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="xc-main-slider__item item">
-                            <div class="xc-main-slider__left">
-                                <div class="xc-main-slider__content">
-                                    <span class="xc-main-slider__subtitle">INTRODUCING NEW</span>
-                                    <h3 class="xc-main-slider__title">Xiaomi Mi 11 Ultra <br> 12GB+256GB</h3>
-                                    <p class="xc-main-slider__info">*Data provided by internal laboratories. Industry
-                                        <br> measurement.
-                                    </p>
-                                    <div class="xc-main-slider__btn">
-                                        <a class="swiftcart-btn" href="shop.html">Shop now <i class="icon-next"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="xc-main-slider__right">
-                                <div class="xc-main-slider__img">
-                                    <img src="~/img/slider/slider-1-2.png" alt="mobile">
-                                    <span class="xc-main-slider__price">$590</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="xc-main-slider__item item">
-                            <div class="xc-main-slider__left">
-                                <div class="xc-main-slider__content">
-                                    <span class="xc-main-slider__subtitle">INTRODUCING NEW</span>
-                                    <h3 class="xc-main-slider__title">Xiaomi Mi 11 Ultra <br> 12GB+256GB</h3>
-                                    <p class="xc-main-slider__info">*Data provided by internal laboratories. Industry
-                                        <br> measurement.
-                                    </p>
-                                    <div class="xc-main-slider__btn">
-                                        <a class="swiftcart-btn" href="shop.html">Shop now <i class="icon-next"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="xc-main-slider__right">
-                                <div class="xc-main-slider__img">
-                                    <img src="~/img/slider/slider-1-3.png" alt="mobile">
-                                    <span class="xc-main-slider__price">$590</span>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
+            <partial name="Partials/_HomeSidebar"/>
+            <partial name="Partials/_HomeTop"/>
         </div>
     </div>
 </div>
 <!-- banner one end -->
-<!-- offer one start -->
-<div class="xc-offer-one pb-80">
-    <div class="container">
-        <div class="xc-sec-heading">
-            <h3 class="xc-sec-heading__title"><span><i class="icon-power"></i></span>Flash Sale</h3>
-        </div>
-        <div class="xc-offer-one__wrap bg-white">
-            <div class="row align-items-md-center">
-                <div class="col-xl-4">
-                    <div class="xc-offer-one__timer">
-                        <h3 class="xc-offer-one__title">Deals and offers</h3>
-                        <p class="xc-oofer-one__info">Hygiene equipments</p>
-                        <div class="xc-offer-one__countdown" data-countdown data-date="Nov 31 2025 20:20:22">
-                            <div class="xc-offer-one__countdown-inner">
-                                <ul>
-                                    <li><span data-days>0</span> Days</li>
-                                    <li><span data-hours>0</span> Hrs</li>
-                                    <li><span data-minutes>0</span> Min</li>
-                                    <li><span data-seconds>0</span> Sec</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-xl-8">
-                    <div class="xc-offer-one__cats">
-                        <div class="row row-cols-lg-5">
-                            <div class="col">
-                                <div class="xc-offer-one__cat">
-                                    <img src="~/img/cats/cat-1-1.png" alt="cat">
-                                    <h4 class="xc-offer-one__cat-title"><a href="product-details.html">Running Snakes</a></h4>
-                                    <span class="xc-offer-one__cat-count">-25%</span>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="xc-offer-one__cat">
-                                    <img src="~/img/cats/cat-1-2.png" alt="cat">
-                                    <h4 class="xc-offer-one__cat-title"><a href="product-details.html">Laptops</a></h4>
-                                    <span class="xc-offer-one__cat-count">-15%</span>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="xc-offer-one__cat">
-                                    <img src="~/img/cats/cat-1-3.png" alt="cat">
-                                    <h4 class="xc-offer-one__cat-title"><a href="product-details.html">GoPro Cameras</a></h4>
-                                    <span class="xc-offer-one__cat-count">-40%</span>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="xc-offer-one__cat">
-                                    <img src="~/img/cats/cat-1-4.png" alt="cat">
-                                    <h4 class="xc-offer-one__cat-title"><a href="product-details.html">Headphones</a></h4>
-                                    <span class="xc-offer-one__cat-count">-35%</span>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="xc-offer-one__cat">
-                                    <img src="~/img/cats/cat-1-5.png" alt="cat">
-                                    <h4 class="xc-offer-one__cat-title"><a href="product-details.html">Canon Camreras</a></h4>
-                                    <span class="xc-offer-one__cat-count">-25%</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- offer one end -->
-
-<div class="xc-sale-one pb-80">
-    <div class="container">
-        <div class="row">
-            <div class="col-xl-4 d-none d-xl-block">
-                <div class="xc-sale-one__banner">
-                    <a href="#"><img src="~/img/resourse/flash-sale-1-1.jpg" alt="sale"></a>
-                </div>
-            </div>
-            <div class="col-xl-8">
-                <div class="xc-product-one__wrapper bg-white">
-                    <div class="row g-0">
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-1.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-2.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$135.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Headphone</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-3.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-4.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-5.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-6.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-7.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-8.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-9.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-10.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-11.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                        <div class="col-sm-4 col-md-3 col-lg-2">
-                            <div class="xc-product-one__item">
-                                <a href="product-details.html">
-                                    <img src="~/img/products/product-1-12.png"
-                                         alt="product">
-                                </a>
-                                <h5 class="xc-product-one__price">$145.00</h5>
-                                <h4 class="xc-product-one__title">
-                                    <a href="product-details.html">Running Snakes</a>
-                                </h4>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
 
 <!-- product two start -->
 <div class="xc-product-two pb-80">
     <div class="container">
         <div class="xc-sec-heading">
-            <h3 class="xc-sec-heading__title"><span><i class="icon-power"></i></span>Recommended Items</h3>
+            <h3 class="xc-sec-heading__title"><span><i class="icon-power"></i></span>Featured Phone</h3>
         </div>
         <div class="row gutter-y-20 row-cols-1 row-cols-md-2 row-cols-lg-4 row-cols-xl-5 ">
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal d-none">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-1.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-2.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
+            @foreach (Product item in ViewBag.Featured)
+            {
+                <div class="col">
+                    <div class="xc-product-two__item">
+                        <span class="xc-product-two__deal d-none">BEST DEALS</span>
+                        <div class="xc-product-two__img">
+                            <img src="~/images/@item.Photo" alt="@item.Name">
+                        </div>
+                        <div class="xc-product-two__ratting">
+                            <i class="icon-star"></i>
+                            <i class="icon-star"></i>
+                            <i class="icon-star"></i>
+                            <i class="icon-star"></i>
+                            <i class="icon-star"></i>
+                            (125)
+                        </div>
+                        <h3 class="xc-product-two__title"><a href="/Product/@item.Slug">@item.Name</a></h3>
+                        <h4 class="xc-product-two__price">@item.Price đ</h4>
+                        <div class="xc-product-two__btn">
+                            <a href="/Product/@item.Slug"><i class="icon-eye"></i></a>
+                            <a href="cart.html"><i class="icon-grocery-store"></i></a>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-3.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal d-none">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-4.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal d-none">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-5.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal d-none">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-6.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-7.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal d-none">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-8.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-9.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col">
-                <div class="xc-product-two__item">
-                    <span class="xc-product-two__deal d-none">BEST DEALS</span>
-                    <div class="xc-product-two__img">
-                        <img src="~/img/products/product-2-10.png" alt="product">
-                    </div>
-                    <div class="xc-product-two__ratting">
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        <i class="icon-star"></i>
-                        (125)
-                    </div>
-                    <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps, 4K/6</a></h3>
-                    <h4 class="xc-product-two__price">$360</h4>
-                    <div class="xc-product-two__btn">
-                        <a href="product-details.html"><i class="icon-eye"></i></a>
-                        <a href="cart.html"><i class="icon-grocery-store"></i></a>
-                    </div>
-                </div>
-            </div>
+            }
         </div>
     </div>
 </div>
 <!-- product two end -->
+
 <!-- top sale product start -->
 <div class="xc-product-four pb-80">
     <div class="container">
@@ -584,10 +66,8 @@
                     <div class="xc-banner-four__img">
                         <img src="~/img/banner/banner-4-1.jpg" alt="banner4">
                         <h3 class="xc-banner-four__title">Xiaomi True Wireless Earbuds</h3>
-                        <p class="xc-banner-four__info">
-                            Escape the noise, It’s time to hear the magic with Xiaomi
-                            Earbuds.
-                        </p>
+                        <p class="xc-banner-four__info">Escape the noise, It’s time to hear the magic with Xiaomi
+                            Earbuds.</p>
                         <p class="xc-banner-four__price">Only for: <span> $299 USD </span></p>
                         <a href="shop.html" class="swiftcart-btn w-100">Shop now <i class="icon-next"></i></a>
                     </div>
@@ -602,12 +82,8 @@
                                     <img src="~/img/products/product-sm-1-1.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -626,12 +102,8 @@
                                     <img src="~/img/products/product-sm-1-2.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -650,12 +122,8 @@
                                     <img src="~/img/products/product-sm-1-3.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -674,12 +142,8 @@
                                     <img src="~/img/products/product-sm-1-4.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -698,12 +162,8 @@
                                     <img src="~/img/products/product-sm-1-5.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -722,12 +182,8 @@
                                     <img src="~/img/products/product-sm-1-6.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -746,12 +202,8 @@
                                     <img src="~/img/products/product-sm-1-7.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -770,12 +222,8 @@
                                     <img src="~/img/products/product-sm-1-8.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -794,12 +242,8 @@
                                     <img src="~/img/products/product-sm-1-9.png" alt="">
                                 </div>
                                 <div class="xc-product-list__content">
-                                    <h3 class="xc-product-list__title">
-                                        <a href="product-details.html">
-                                            27-inch FHD 1080p
-                                            IPS GamingLED Monitor
-                                        </a>
-                                    </h3>
+                                    <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p
+                                            IPS GamingLED Monitor</a></h3>
                                     <div class="xc-product-list__ratting">
                                         <i class="icon-star"></i>
                                         <i class="icon-star"></i>
@@ -819,6 +263,7 @@
     </div>
 </div>
 <!-- top sale product end -->
+
 <!-- banner two start  -->
 <div class="xc-banner_two pb-80">
     <div class="container">
@@ -847,6 +292,7 @@
     </div>
 </div>
 <!-- banner two end  -->
+
 <!--  best deal start -->
 <div class="xc-best-deal pb-80">
     <div class="container">
@@ -869,11 +315,9 @@
         <div class="xc-best-deal__filter-box tabs-box">
             <div class="xc-best-deal__filter-box-wrap">
                 <ul class="xc-best-deal__filter-btn tab-buttons">
-                    <li data-tab="#all" class="tab-btn active-btn">
-                        <span>all products</span>
+                    <li data-tab="#all" class="tab-btn active-btn"><span>all products</span>
                     </li>
-                    <li data-tab="#tshirt" class="tab-btn">
-                        <span>t-shirt</span>
+                    <li data-tab="#tshirt" class="tab-btn"><span>t-shirt</span>
                     </li>
                     <li data-tab="#realistic" class="tab-btn"><span>Smart Phone</span></li>
                     <li data-tab="#illustration" class="tab-btn"><span>Furniture</span></li>
@@ -885,10 +329,8 @@
             <div class="row gutter-y-30">
                 <div class="col-lg-3">
                     <div class="xc-best-deal__banner bg-black">
-                        <p class="xc-best-deal__banner-title">
-                            CC Camera & ACCESSORIES <span>40% Discount</span>For all
-                            electronics products
-                        </p>
+                        <p class="xc-best-deal__banner-title">CC Camera & ACCESSORIES <span>40% Discount</span>For all
+                            electronics products</p>
                         <img src="~/img/resourse/best-deal-banner-1-1.png" alt="best deal">
                         <a href="shop.html" class="swiftcart-btn">Shop now <i class="icon-next"></i></a>
                     </div>
@@ -910,12 +352,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                W41 Bluetooth On Ear Headphone
-                                                with Mic
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">W41 Bluetooth On Ear Headphone
+                                                with Mic</a></h3>
                                         <h4 class="xc-product-three__price">$360</h4>
                                     </div>
                                 </div>
@@ -932,12 +370,8 @@
                                             <i class="icon-star"></i>
                                             (16)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Iphone 4G LTE Pro Prepaid
-                                                Smartphone
-                                            </a>
-                                        </h3>
+                                        <h3 class="xc-product-three__title"><a href="product-details.html">Iphone 4G LTE Pro Prepaid
+                                                Smartphone</a></h3>
                                         <h4 class="xc-product-three__price">$60</h4>
                                     </div>
                                 </div>
@@ -955,12 +389,8 @@
                                             <i class="icon-star"></i>
                                             (54)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                ASICS Women's Gel-Nimbus 25
-                                                LITE-Show...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">ASICS Women's Gel-Nimbus 25
+                                                LITE-Show...</a></h3>
                                         <h4 class="xc-product-three__price">$380</h4>
                                     </div>
                                 </div>
@@ -977,12 +407,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$160</h4>
                                     </div>
                                 </div>
@@ -999,12 +425,8 @@
                                             <i class="icon-star"></i>
                                             (15)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1022,12 +444,8 @@
                                             <i class="icon-star"></i>
                                             (17)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p IPS Gaming LED
-                                                Monitor
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p IPS Gaming LED
+                                                Monitor</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1045,12 +463,8 @@
                                             <i class="icon-star"></i>
                                             (45)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                10 “Shutter Exhaust Fan,
-                                                High-speed 820...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">10 “Shutter Exhaust Fan,
+                                                High-speed 820...</a></h3>
                                         <h4 class="xc-product-three__price">$140</h4>
                                     </div>
                                 </div>
@@ -1067,12 +481,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Basics Carry-On Travel Backpack
-                                                - Bule
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Basics Carry-On Travel Backpack
+                                                - Bule</a></h3>
                                         <h4 class="xc-product-three__price">$70</h4>
                                     </div>
                                 </div>
@@ -1090,8 +500,7 @@
                                             <i class="icon-star"></i>
                                             (31)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">Mens Premium Cotton T-shirt</a>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Mens Premium Cotton T-shirt</a>
                                         </h3>
                                         <h4 class="xc-product-three__price">$190</h4>
                                     </div>
@@ -1109,12 +518,8 @@
                                             <i class="icon-star"></i>
                                             (5)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Wooden stool Kater tool Bar
-                                                Stools
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Wooden stool Kater tool Bar
+                                                Stools</a></h3>
                                         <h4 class="xc-product-three__price">$40</h4>
                                     </div>
                                 </div>
@@ -1136,8 +541,7 @@
                                             <i class="icon-star"></i>
                                             (31)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">Mens Premium Cotton T-shirt</a>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Mens Premium Cotton T-shirt</a>
                                         </h3>
                                         <h4 class="xc-product-three__price">$190</h4>
                                     </div>
@@ -1155,12 +559,8 @@
                                             <i class="icon-star"></i>
                                             (16)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Iphone 4G LTE Pro Prepaid
-                                                Smartphone
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Iphone 4G LTE Pro Prepaid
+                                                Smartphone</a></h3>
                                         <h4 class="xc-product-three__price">$60</h4>
                                     </div>
                                 </div>
@@ -1178,12 +578,8 @@
                                             <i class="icon-star"></i>
                                             (54)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                ASICS Women's Gel-Nimbus 25
-                                                LITE-Show...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">ASICS Women's Gel-Nimbus 25
+                                                LITE-Show...</a></h3>
                                         <h4 class="xc-product-three__price">$380</h4>
                                     </div>
                                 </div>
@@ -1200,12 +596,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$160</h4>
                                     </div>
                                 </div>
@@ -1222,12 +614,8 @@
                                             <i class="icon-star"></i>
                                             (15)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1245,12 +633,8 @@
                                             <i class="icon-star"></i>
                                             (17)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p IPS Gaming LED
-                                                Monitor
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p IPS Gaming LED
+                                                Monitor</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1268,12 +652,8 @@
                                             <i class="icon-star"></i>
                                             (45)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                10 “Shutter Exhaust Fan,
-                                                High-speed 820...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">10 “Shutter Exhaust Fan,
+                                                High-speed 820...</a></h3>
                                         <h4 class="xc-product-three__price">$140</h4>
                                     </div>
                                 </div>
@@ -1290,12 +670,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Basics Carry-On Travel Backpack
-                                                - Bule
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Basics Carry-On Travel Backpack
+                                                - Bule</a></h3>
                                         <h4 class="xc-product-three__price">$70</h4>
                                     </div>
                                 </div>
@@ -1312,12 +688,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                W41 Bluetooth On Ear Headphone
-                                                with Mic
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">W41 Bluetooth On Ear Headphone
+                                                with Mic</a></h3>
                                         <h4 class="xc-product-three__price">$360</h4>
                                     </div>
                                 </div>
@@ -1334,12 +706,8 @@
                                             <i class="icon-star"></i>
                                             (5)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Wooden stool Kater tool Bar
-                                                Stools
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Wooden stool Kater tool Bar
+                                                Stools</a></h3>
                                         <h4 class="xc-product-three__price">$40</h4>
                                     </div>
                                 </div>
@@ -1360,12 +728,8 @@
                                             <i class="icon-star"></i>
                                             (16)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Iphone 4G LTE Pro Prepaid
-                                                Smartphone
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Iphone 4G LTE Pro Prepaid
+                                                Smartphone</a></h3>
                                         <h4 class="xc-product-three__price">$60</h4>
                                     </div>
                                 </div>
@@ -1382,12 +746,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                W41 Bluetooth On Ear Headphone
-                                                with Mic
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">W41 Bluetooth On Ear Headphone
+                                                with Mic</a></h3>
                                         <h4 class="xc-product-three__price">$360</h4>
                                     </div>
                                 </div>
@@ -1405,12 +765,8 @@
                                             <i class="icon-star"></i>
                                             (54)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                ASICS Women's Gel-Nimbus 25
-                                                LITE-Show...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">ASICS Women's Gel-Nimbus 25
+                                                LITE-Show...</a></h3>
                                         <h4 class="xc-product-three__price">$380</h4>
                                     </div>
                                 </div>
@@ -1427,12 +783,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$160</h4>
                                     </div>
                                 </div>
@@ -1449,12 +801,8 @@
                                             <i class="icon-star"></i>
                                             (15)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1472,12 +820,8 @@
                                             <i class="icon-star"></i>
                                             (17)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p IPS Gaming LED
-                                                Monitor
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p IPS Gaming LED
+                                                Monitor</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1495,12 +839,8 @@
                                             <i class="icon-star"></i>
                                             (45)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                10 “Shutter Exhaust Fan,
-                                                High-speed 820...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">10 “Shutter Exhaust Fan,
+                                                High-speed 820...</a></h3>
                                         <h4 class="xc-product-three__price">$140</h4>
                                     </div>
                                 </div>
@@ -1517,12 +857,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Basics Carry-On Travel Backpack
-                                                - Bule
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Basics Carry-On Travel Backpack
+                                                - Bule</a></h3>
                                         <h4 class="xc-product-three__price">$70</h4>
                                     </div>
                                 </div>
@@ -1540,8 +876,7 @@
                                             <i class="icon-star"></i>
                                             (31)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">Mens Premium Cotton T-shirt</a>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Mens Premium Cotton T-shirt</a>
                                         </h3>
                                         <h4 class="xc-product-three__price">$190</h4>
                                     </div>
@@ -1559,12 +894,8 @@
                                             <i class="icon-star"></i>
                                             (5)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Wooden stool Kater tool Bar
-                                                Stools
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Wooden stool Kater tool Bar
+                                                Stools</a></h3>
                                         <h4 class="xc-product-three__price">$40</h4>
                                     </div>
                                 </div>
@@ -1585,12 +916,8 @@
                                             <i class="icon-star"></i>
                                             (5)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Wooden stool Kater tool Bar
-                                                Stools
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Wooden stool Kater tool Bar
+                                                Stools</a></h3>
                                         <h4 class="xc-product-three__price">$40</h4>
                                     </div>
                                 </div>
@@ -1607,12 +934,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                W41 Bluetooth On Ear Headphone
-                                                with Mic
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">W41 Bluetooth On Ear Headphone
+                                                with Mic</a></h3>
                                         <h4 class="xc-product-three__price">$360</h4>
                                     </div>
                                 </div>
@@ -1629,12 +952,8 @@
                                             <i class="icon-star"></i>
                                             (16)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Iphone 4G LTE Pro Prepaid
-                                                Smartphone
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Iphone 4G LTE Pro Prepaid
+                                                Smartphone</a></h3>
                                         <h4 class="xc-product-three__price">$60</h4>
                                     </div>
                                 </div>
@@ -1652,12 +971,8 @@
                                             <i class="icon-star"></i>
                                             (54)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                ASICS Women's Gel-Nimbus 25
-                                                LITE-Show...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">ASICS Women's Gel-Nimbus 25
+                                                LITE-Show...</a></h3>
                                         <h4 class="xc-product-three__price">$380</h4>
                                     </div>
                                 </div>
@@ -1674,12 +989,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$160</h4>
                                     </div>
                                 </div>
@@ -1696,12 +1007,8 @@
                                             <i class="icon-star"></i>
                                             (15)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p Gaming LED
-                                                Monitor...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                                Monitor...</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1719,12 +1026,8 @@
                                             <i class="icon-star"></i>
                                             (17)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                27-inch FHD 1080p IPS Gaming LED
-                                                Monitor
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p IPS Gaming LED
+                                                Monitor</a></h3>
                                         <h4 class="xc-product-three__price">$210</h4>
                                     </div>
                                 </div>
@@ -1742,12 +1045,8 @@
                                             <i class="icon-star"></i>
                                             (45)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                10 “Shutter Exhaust Fan,
-                                                High-speed 820...
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">10 “Shutter Exhaust Fan,
+                                                High-speed 820...</a></h3>
                                         <h4 class="xc-product-three__price">$140</h4>
                                     </div>
                                 </div>
@@ -1764,12 +1063,8 @@
                                             <i class="icon-star"></i>
                                             (25)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">
-                                                Basics Carry-On Travel Backpack
-                                                - Bule
-                                            </a>
-                                        </h3>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Basics Carry-On Travel Backpack
+                                                - Bule</a></h3>
                                         <h4 class="xc-product-three__price">$70</h4>
                                     </div>
                                 </div>
@@ -1787,8 +1082,7 @@
                                             <i class="icon-star"></i>
                                             (31)
                                         </div>
-                                        <h3 class="xc-product-three__title">
-                                            <a href="product-details.html">Mens Premium Cotton T-shirt</a>
+                                       <h3 class="xc-product-three__title"><a href="product-details.html">Mens Premium Cotton T-shirt</a>
                                         </h3>
                                         <h4 class="xc-product-three__price">$190</h4>
                                     </div>
@@ -1802,6 +1096,7 @@
     </div>
 </div>
 <!--  best deal end -->
+
 <!-- feature one start -->
 <div class="xc-features-one">
     <div class="container">
@@ -1854,6 +1149,7 @@
     </div>
 </div>
 <!-- feature one end -->
+
 <!--  best deal start -->
 <div class="xc-best-deal pt-80 pb-80">
     <div class="container">
@@ -1863,11 +1159,9 @@
         <div class="xc-best-deal__filter-box tabs-box">
             <div class="xc-best-deal__filter-box-wrap">
                 <ul class="xc-best-deal__filter-btn tab-buttons">
-                    <li data-tab="#allmanwoman" class="tab-btn active-btn">
-                        <span>all products</span>
+                    <li data-tab="#allmanwoman" class="tab-btn active-btn"><span>all products</span>
                     </li>
-                    <li data-tab="#man" class="tab-btn">
-                        <span>Man</span>
+                    <li data-tab="#man" class="tab-btn"><span>Man</span>
                     </li>
                     <li data-tab="#women" class="tab-btn"><span>Women</span></li>
                 </ul>
@@ -1892,12 +1186,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -1919,12 +1209,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -1946,12 +1232,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -1973,12 +1255,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2000,12 +1278,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2031,12 +1305,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2058,12 +1328,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2085,12 +1351,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2112,12 +1374,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2139,12 +1397,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2170,12 +1424,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2197,12 +1447,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2224,12 +1470,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2251,12 +1493,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2278,12 +1516,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2298,6 +1532,7 @@
     </div>
 </div>
 <!--  best deal end -->
+
 <!-- banner three start  -->
 <div class="xc-banner-three">
     <div class="container">
@@ -2308,10 +1543,8 @@
                         <div class="xc-banner-three__content">
                             <span class="xc-banner-three__subtitle">INTRODUCING</span>
                             <h3 class="xc-banner-three__title">New Apple <br> Homepod Mini</h3>
-                            <p class="xc-banner-three__info">
-                                Jam-packed with innovation, <br> HomePod mini delivers
-                                unexpectedly.
-                            </p>
+                            <p class="xc-banner-three__info">Jam-packed with innovation, <br> HomePod mini delivers
+                                unexpectedly.</p>
                             <div class="xc-banner-three__btn">
                                 <a class="swiftcart-btn" href="shop.html">Shop now <i class="icon-next"></i></a>
                             </div>
@@ -2330,8 +1563,7 @@
                         <div class="xc-banner-three__content">
                             <span class="xc-banner-three__subtitle">INTRODUCING NEW</span>
                             <h3 class="xc-banner-three__title">Xiaomi Mi 11 Ultra <br> 12GB+256GB</h3>
-                            <p class="xc-banner-three__info">
-                                *Data provided by internal <br> laboratories. Industry
+                            <p class="xc-banner-three__info">*Data provided by internal <br> laboratories. Industry
                                 measurement.
                             </p>
                             <div class="xc-banner-three__btn">
@@ -2351,6 +1583,7 @@
     </div>
 </div>
 <!-- bammer three end -->
+
 <!--  best deal start -->
 <div class="xc-best-deal pt-80 pb-80">
     <div class="container">
@@ -2360,11 +1593,9 @@
         <div class="xc-best-deal__filter-box tabs-box">
             <div class="xc-best-deal__filter-box-wrap">
                 <ul class="xc-best-deal__filter-btn tab-buttons">
-                    <li data-tab="#alldigital" class="tab-btn active-btn">
-                        <span>all products</span>
+                    <li data-tab="#alldigital" class="tab-btn active-btn"><span>all products</span>
                     </li>
-                    <li data-tab="#digital" class="tab-btn">
-                        <span>Digital</span>
+                    <li data-tab="#digital" class="tab-btn"><span>Digital</span>
                     </li>
                     <li data-tab="#electronics" class="tab-btn"><span>Electronics</span></li>
                 </ul>
@@ -2389,12 +1620,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2416,12 +1643,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2443,12 +1666,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2470,12 +1689,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2497,12 +1712,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2528,12 +1739,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2555,12 +1762,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2582,12 +1785,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2609,12 +1808,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2636,12 +1831,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2667,12 +1858,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2694,12 +1881,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2721,12 +1904,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2748,12 +1927,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2775,12 +1950,8 @@
                                     <i class="icon-star"></i>
                                     (125)
                                 </div>
-                                <h3 class="xc-product-two__title">
-                                    <a href="#">
-                                        Basics High-Speed HDMI Cable 18 Gbps,
-                                        4K/6
-                                    </a>
-                                </h3>
+                                <h3 class="xc-product-two__title"><a href="#">Basics High-Speed HDMI Cable 18 Gbps,
+                                        4K/6</a></h3>
                                 <h4 class="xc-product-two__price">$360</h4>
                                 <div class="xc-product-two__btn">
                                     <a href="product-details.html"><i class="icon-eye"></i></a>
@@ -2795,6 +1966,7 @@
     </div>
 </div>
 <!--  best deal end -->
+
 <!-- product list start -->
 <div class="xc-product-list pb-80">
     <div class="container">
@@ -2808,13 +1980,9 @@
                             <img src="~/img/products/product-sm-1-1.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2823,13 +1991,9 @@
                             <img src="~/img/products/product-sm-1-2.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2838,13 +2002,9 @@
                             <img src="~/img/products/product-sm-1-3.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2858,13 +2018,9 @@
                             <img src="~/img/products/product-sm-1-4.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2873,13 +2029,9 @@
                             <img src="~/img/products/product-sm-1-5.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2888,13 +2040,9 @@
                             <img src="~/img/products/product-sm-1-6.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2908,13 +2056,9 @@
                             <img src="~/img/products/product-sm-1-7.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2923,13 +2067,9 @@
                             <img src="~/img/products/product-sm-1-8.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2938,13 +2078,9 @@
                             <img src="~/img/products/product-sm-1-9.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2958,13 +2094,9 @@
                             <img src="~/img/products/product-sm-1-10.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2973,13 +2105,9 @@
                             <img src="~/img/products/product-sm-1-11.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -2988,13 +2116,9 @@
                             <img src="~/img/products/product-sm-1-12.png" alt="">
                         </div>
                         <div class="xc-product-list__content">
-                            <h3 class="xc-product-list__title">
-                                <a href="product-details.html">
-                                    27-inch FHD 1080p IPS
+                            <h3 class="xc-product-list__title"><a href="product-details.html">27-inch FHD 1080p IPS
                                     Gaming
-                                    LED Monitor
-                                </a>
-                            </h3>
+                                    LED Monitor</a></h3>
                             <span class="xc-product-list__price">$360</span>
                         </div>
                     </div>
@@ -3004,6 +2128,7 @@
     </div>
 </div>
 <!-- product list emd -->
+
 <!-- top sale product start -->
 <div class="xc-product-five pb-80">
     <div class="container">
@@ -3046,12 +2171,8 @@
                                     <i class="icon-star"></i>
                                     (25)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        W41 Bluetooth On Ear Headphone
-                                        with Mic
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">W41 Bluetooth On Ear Headphone
+                                        with Mic</a></h3>
                                 <h4 class="xc-product-three__price">$360</h4>
                             </div>
                         </div>
@@ -3068,12 +2189,8 @@
                                     <i class="icon-star"></i>
                                     (16)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        Iphone 4G LTE Pro Prepaid
-                                        Smartphone
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">Iphone 4G LTE Pro Prepaid
+                                        Smartphone</a></h3>
                                 <h4 class="xc-product-three__price">$60</h4>
                             </div>
                         </div>
@@ -3091,12 +2208,8 @@
                                     <i class="icon-star"></i>
                                     (54)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        ASICS Women's Gel-Nimbus 25
-                                        LITE-Show...
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">ASICS Women's Gel-Nimbus 25
+                                        LITE-Show...</a></h3>
                                 <h4 class="xc-product-three__price">$380</h4>
                             </div>
                         </div>
@@ -3113,12 +2226,8 @@
                                     <i class="icon-star"></i>
                                     (25)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        27-inch FHD 1080p Gaming LED
-                                        Monitor...
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                        Monitor...</a></h3>
                                 <h4 class="xc-product-three__price">$160</h4>
                             </div>
                         </div>
@@ -3135,12 +2244,8 @@
                                     <i class="icon-star"></i>
                                     (15)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        27-inch FHD 1080p Gaming LED
-                                        Monitor...
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p Gaming LED
+                                        Monitor...</a></h3>
                                 <h4 class="xc-product-three__price">$210</h4>
                             </div>
                         </div>
@@ -3158,12 +2263,8 @@
                                     <i class="icon-star"></i>
                                     (17)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        27-inch FHD 1080p IPS Gaming LED
-                                        Monitor
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">27-inch FHD 1080p IPS Gaming LED
+                                        Monitor</a></h3>
                                 <h4 class="xc-product-three__price">$210</h4>
                             </div>
                         </div>
@@ -3181,12 +2282,8 @@
                                     <i class="icon-star"></i>
                                     (45)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        10 “Shutter Exhaust Fan,
-                                        High-speed 820...
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">10 “Shutter Exhaust Fan,
+                                        High-speed 820...</a></h3>
                                 <h4 class="xc-product-three__price">$140</h4>
                             </div>
                         </div>
@@ -3203,12 +2300,8 @@
                                     <i class="icon-star"></i>
                                     (25)
                                 </div>
-                                <h3 class="xc-product-three__title">
-                                    <a href="product-details.html">
-                                        Basics Carry-On Travel Backpack
-                                        - Bule
-                                    </a>
-                                </h3>
+                               <h3 class="xc-product-three__title"><a href="product-details.html">Basics Carry-On Travel Backpack
+                                        - Bule</a></h3>
                                 <h4 class="xc-product-three__price">$70</h4>
                             </div>
                         </div>
@@ -3219,6 +2312,7 @@
     </div>
 </div>
 <!-- top sale product end -->
+
 <!-- seller one start  -->
 <div class="xc-seller-one pb-80">
     <div class="container">
@@ -3245,7 +2339,7 @@
                             </span>
                         </div>
                         <div class="xc-seller-one__button">
-                            <a class="xc-seller-one__btn" href="vendor.html">Visit Store <i class="icon-next"></i></a>
+                           <a class="xc-seller-one__btn" href="vendor.html">Visit Store <i class="icon-next"></i></a>
                         </div>
                     </div>
                 </div>
@@ -3264,7 +2358,7 @@
                             </span>
                         </div>
                         <div class="xc-seller-one__button">
-                            <a class="xc-seller-one__btn" href="vendor.html">Visit Store <i class="icon-next"></i></a>
+                           <a class="xc-seller-one__btn" href="vendor.html">Visit Store <i class="icon-next"></i></a>
                         </div>
                     </div>
                 </div>
@@ -3283,7 +2377,7 @@
                             </span>
                         </div>
                         <div class="xc-seller-one__button">
-                            <a class="xc-seller-one__btn" href="vendor.html">Visit Store <i class="icon-next"></i></a>
+                           <a class="xc-seller-one__btn" href="vendor.html">Visit Store <i class="icon-next"></i></a>
                         </div>
                     </div>
                 </div>
@@ -3311,6 +2405,7 @@
     </div>
 </div>
 <!-- seller one end  -->
+
 <!-- ads start -->
 <div class="xc-ads-one">
     <div class="container">
@@ -3324,6 +2419,7 @@
     </div>
 </div>
 <!-- ads end -->
+
 <!-- seller one start  -->
 <div class="xc-brand-one pt-80 pb-80">
     <div class="container">
@@ -3412,5 +2508,3 @@
     </div>
 </div>
 <!-- seller one end  -->
-
-

@@ -69,63 +69,17 @@ namespace PhoneShop.Migrations
                     b.Property<decimal?>("PriceSale")
                         .HasColumnType("money");
 
+                    b.Property<string>("Slug")
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<bool?>("isFeatured")
+                        .HasColumnType("bit");
+
                     b.HasKey("Id");
 
                     b.HasIndex("CategoryId");
 
                     b.ToTable("Products");
-                });
-
-            modelBuilder.Entity("PhoneShop.Models.Role", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("Name")
-                        .HasColumnType("nvarchar(200)");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Roles");
-                });
-
-            modelBuilder.Entity("PhoneShop.Models.User", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("Photo")
-                        .HasColumnType("nvarchar(200)");
-
-                    b.Property<int?>("RoleId")
-                        .HasColumnType("int");
-
-                    b.Property<string>("address")
-                        .HasColumnType("text");
-
-                    b.Property<string>("email")
-                        .HasColumnType("nvarchar(200)");
-
-                    b.Property<string>("name")
-                        .HasColumnType("nvarchar(200)");
-
-                    b.Property<string>("password")
-                        .HasColumnType("nvarchar(200)");
-
-                    b.Property<string>("phone")
-                        .HasColumnType("nvarchar(200)");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("RoleId");
-
-                    b.ToTable("Users");
                 });
 
             modelBuilder.Entity("PhoneShop.Models.Product", b =>
@@ -135,15 +89,6 @@ namespace PhoneShop.Migrations
                         .HasForeignKey("CategoryId");
 
                     b.Navigation("Category");
-                });
-
-            modelBuilder.Entity("PhoneShop.Models.User", b =>
-                {
-                    b.HasOne("PhoneShop.Models.Role", "Role")
-                        .WithMany()
-                        .HasForeignKey("RoleId");
-
-                    b.Navigation("Role");
                 });
 #pragma warning restore 612, 618
         }

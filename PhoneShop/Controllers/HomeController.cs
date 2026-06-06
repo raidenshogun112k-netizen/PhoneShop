@@ -1,13 +1,29 @@
-using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using PhoneShop.DB;
 using PhoneShop.Models;
+using System.Diagnostics;
 
 namespace PhoneShop.Controllers
 {
+
     public class HomeController : Controller
     {
-        public IActionResult Index()
+        readonly PhoneShopDbContext _ctx;
+
+        public HomeController(PhoneShopDbContext ctx)
         {
+            _ctx = ctx;
+        }
+
+        public async Task<IActionResult> Index()
+        {
+            var featured = await _ctx.Products
+                .Where(p=>p.isFeatured!.Value)
+                .Take(10)
+                .ToListAsync();
+            ViewBag.Featured = featured;
+
             return View();
         }
 
@@ -21,6 +37,7 @@ namespace PhoneShop.Controllers
         {
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
+
         public IActionResult Products()
         {
             return View();
